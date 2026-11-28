@@ -1,0 +1,15 @@
+# [build-system]：声明用哪个工具把源码构建成 wheel/sdist。
+# pip / uv 装这个包时（包括 editable 安装）会先按这张表准备构建环境。
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# [project]：包的核心元信息，packaging 工具和 PyPI 读的就是这张表。
+# 只保留必需项：包名、版本号、一句话描述、README 位置、最低 Python 版本。
+[project]
+name = "cryptokit"
+version = "0.1.0"
+description = "Pure-Python implementations of common cryptographic algorithms."
+readme = "README.md"
+# python所需最低版本
+requires-python = ">=3.10"
