@@ -551,7 +551,6 @@ def _aes_block_encrypt(data: bytes, key: bytes | list[list[list[int]]]) -> bytes
     :param key:
     :return:
     """
-
     if len(data) != 16:
         raise ValueError("The _aes_block data must be 128bit")
 
